@@ -12,7 +12,7 @@ _Note: This aspect of building the database from source files is still under dev
 
 # Options
 
-The options dialog can be opened from the main screen by click the `Options` button. (Imagine that!  😄)
+The options dialog can be opened from the main screen by click the `Options` button.
 
 ## General
 
