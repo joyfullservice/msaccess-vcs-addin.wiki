@@ -12,6 +12,10 @@ _Note: This aspect of building the database from source files is still under dev
 
 # Options
 
+The options dialog can be opened from the main screen by click the `Options` button. (Imagine that!  😄)
+
+## General
+
  * **Export Folder** - I like to keep this relative to the project, but it can be customized here.
  * **Show Debug** - Show more verbose messages while running.
  * **Include VBE** - Access objects are always exported, and include the VBA code. This option gives you the ability to also export the VBE objects, which can be helpful if you are dragging and dropping these files to other projects, or importing as VBE objects.
