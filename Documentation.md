@@ -14,6 +14,8 @@ _Note: This aspect of building the database from source files is still under dev
 
 The options dialog can be opened from the main screen by click the `Options` button.
 
+![](/img/options-general.jpg)
+
 ## General
 
  * **Export Folder** - I like to keep this relative to the project, but it can be customized here.
