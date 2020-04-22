@@ -14,7 +14,7 @@ _Note: This aspect of building the database from source files is still under dev
 
 The options dialog can be opened from the main screen by click the `Options` button.
 
-![](/img/options-general.jpg)
+[[img/options-general.jpg]]
 
 ## General
 
