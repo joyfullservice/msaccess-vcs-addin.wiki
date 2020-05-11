@@ -23,8 +23,8 @@ If you are looking for a specific type of object or property that you want to ex
 
 The *Testing* column indicates whether a test item and testing code has been created in the *Testing.accdb* database to verify that particular item after import from source code. *Test location* indicates where to find the object in the database.
 
-|Type                   |Export|Import|VBA Class|Notes|
-|-----------------------|:----:|:----:|---------|-----|
+|Type                   |Export|Import|VBA Class|
+|-----------------------|:----:|:----:|---------|
 |💼 **TABLES**
 |Access Table           |✔️|✔️|clsDbTableDef
 |Table SQL              |✔️|✔️|clsDbTableDef
@@ -39,7 +39,7 @@ The *Testing* column indicates whether a test item and testing code has been cre
 |💼 **QUERIES**
 |Designer Layout        |✔️|✔️|clsDbQuery
 |SQL Output             |✔️|✔️|clsDbQuery
-|Formatted SQL          |❌|||Planned but not finished
+|Formatted SQL          |❌|n/a|
 |Pass Through Queries   |✔️|✔️|clsDbQuery
 |💼 **FORMS**
 |Form objects           |✔️|✔️|clsDbForm
@@ -56,16 +56,16 @@ The *Testing* column indicates whether a test item and testing code has been cre
 |DAO Properties         |✔️|✔️|clsDbProperty
 |Project Properties     |✔️|✔️|clsDbProjProperty
 |Object Descriptions    |✔️|✔️|clsDbDocument
-|Application Icon       |✔️|✔️|clsDbProperty|(clsDbProjProperty for ADP)
+|Application Icon       |✔️|✔️|clsDbProperty
 |Embedded Images        |❌|||
-|Saved Imp/Exp Specs    |✔️|✔️|clsDbSavedSpec|
-|System Imp/Exp Specs   |✔️|✔️|clsDbImexSpec|
+|Saved Imp/Exp Specs    |✔️|✔️|clsDbSavedSpec
+|System Imp/Exp Specs   |✔️|✔️|clsDbImexSpec
 |Summary Properties     |✔️|✔️|clsDbDocument
 |Nav. Pane Groups|
 |💼 **VBE PROJECT**
-|Project Properties     |✔️|✔️|clsDbVbeProject|
-|GUID References        |✔️|✔️|clsDbVbeReference|
-|File/Lib References    |✔️|✔️|clsDbVbeReference|
+|Project Properties     |✔️|✔️|clsDbVbeProject
+|GUID References        |✔️|✔️|clsDbVbeReference
+|File/Lib References    |✔️|✔️|clsDbVbeReference
 |Forms 2.0 documents    
 |💼 **ADP PROJECTS**
 |Connection Settings    |||clsDbProjProperty
@@ -75,7 +75,7 @@ The *Testing* column indicates whether a test item and testing code has been cre
 |SQL Tables             |✔️|n/a|clsAdpTable
 |SQL Triggers           |✔️|n/a|clsAdpTrigger
 |💼 **OTHER**||||
-|Saved VCS Options      |✔️|✔️|clsOptions|
+|Saved VCS Options      |✔️|✔️|clsOptions
 
 
 ## ADP Projects
