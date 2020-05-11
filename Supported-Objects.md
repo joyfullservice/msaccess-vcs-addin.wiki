@@ -23,59 +23,63 @@ If you are looking for a specific type of object or property that you want to ex
 
 The *Testing* column indicates whether a test item and testing code has been created in the *Testing.accdb* database to verify that particular item after import from source code. *Test location* indicates where to find the object in the database.
 
-|Type                   |Export|Import|VBA Class|Testing|Test Location|Notes|
-|-----------------------|:----:|:----:|---------|:-----:|-|-|
+|Type                   |Export|Import|VBA Class|Notes|
+|-----------------------|:----:|:----:|---------|-----|
 |💼 **TABLES**
-|Access Table           |✔️|✔️|clsDbTableDef|✔️|tblInternal
-|Table SQL              |✔️|✔️|clsDbTableDef|✔️|tblInternal
-|Linked Table           |✔️|✔️|clsDbTableDef|✔️|tblLinkedCSV
-|Linked PrimaryKey      |✔️|✔️|clsDbTableDef||
-|ODBC Table             |✔️|✔️|clsDbTableDef||
-|Linked Structure       |✔️|✔️|clsDbTableDef|✔️|tblLinkedCSV
-|Table Data (TDF)       |✔️|✔️|clsDbTableData|✔️|tblInternal
-|Table Data (XML)       |✔️|✔️|clsDbTableData|✔️|tblSaveXML
-|Relationships          |✔️|✔️|clsDbRelation|✔️|Relationships|tblInternal-tblSaveXML
-|Table Data Macros      |✔️|✔️|clsDbTableDataMacro|✔️|tblSaveXML|Sets UpdateDate after edit
+|Access Table           |✔️|✔️|clsDbTableDef
+|Table SQL              |✔️|✔️|clsDbTableDef
+|Linked Table           |✔️|✔️|clsDbTableDef
+|Linked PrimaryKey      |✔️|✔️|clsDbTableDef
+|ODBC Table             |✔️|✔️|clsDbTableDef
+|Linked Structure       |✔️|✔️|clsDbTableDef
+|Table Data (TDF)       |✔️|✔️|clsDbTableData
+|Table Data (XML)       |✔️|✔️|clsDbTableData
+|Relationships          |✔️|✔️|clsDbRelation
+|Table Data Macros      |✔️|✔️|clsDbTableDataMacro
 |💼 **QUERIES**
-|Designer Layout        |✔️|✔️|clsDbQuery|
-|SQL Output             |✔️|✔️|clsDbQuery|
-|Formatted SQL          |❌|||||Planned but not finished
-|Pass Through Queries   |✔️|✔️|clsDbQuery|
+|Designer Layout        |✔️|✔️|clsDbQuery
+|SQL Output             |✔️|✔️|clsDbQuery
+|Formatted SQL          |❌|||Planned but not finished
+|Pass Through Queries   |✔️|✔️|clsDbQuery
 |💼 **FORMS**
-|Form objects           |✔️|✔️|clsDbForm|
+|Form objects           |✔️|✔️|clsDbForm
 |💼 **REPORTS**
-|Report objects         |✔️|✔️|clsDbReport|
-|Saved print settings   |✔️|✔️|clsDbReport|||Optional
+|Report objects         |✔️|✔️|clsDbReport
+|Saved print settings   |✔️|✔️|clsDbReport|Optional
 |💼 **MACROS**
-|Macro objects          |✔️|✔️|clsDbMacro||
+|Macro objects          |✔️|✔️|clsDbMacro
 |💼 **MODULES**
-|Standard Modules       |✔️|✔️|clsDbModule|
-|Class Modules          |✔️|✔️|clsDbModule|
-|Object Modules         |✔️|✔️|clsDbModule|
+|Standard Modules       |✔️|✔️|clsDbModule
+|Class Modules          |✔️|✔️|clsDbModule
+|Object Modules         |✔️|✔️|clsDbModule
 |💼 **DATABASE**
-|DAO Properties|✔️|✔️|clsDbProperty|
-|Project Properties|✔️|✔️|clsDbProjProperty|
-|Object Descriptions||||
-|Application Icon|✔️|✔️|clsDbProperty*|||clsDbProjProperty for ADP
-|Embedded Images||||
+|DAO Properties         |✔️|✔️|clsDbProperty
+|Project Properties     |✔️|✔️|clsDbProjProperty
+|Object Descriptions    |✔️|✔️|clsDbDocument
+|Application Icon       |✔️|✔️|clsDbProperty|(clsDbProjProperty for ADP)
+|Embedded Images        |❌|||
 |Saved Imp/Exp Specs    |✔️|✔️|clsDbSavedSpec|
 |System Imp/Exp Specs   |✔️|✔️|clsDbImexSpec|
-|File Properties||||
+|Summary Properties     |✔️|✔️|clsDbDocument
 |Nav. Pane Groups|
 |💼 **VBE PROJECT**
-|Project Properties|✔️|✔️|clsDbVbeProject|
-|GUID References|✔️|✔️|clsDbVbeReference|
-|File/Lib References|✔️|✔️|clsDbVbeReference|
+|Project Properties     |✔️|✔️|clsDbVbeProject|
+|GUID References        |✔️|✔️|clsDbVbeReference|
+|File/Lib References    |✔️|✔️|clsDbVbeReference|
 |Forms 2.0 documents    
 |💼 **ADP PROJECTS**
-|Access Components |✔️|✔️|(Multiple)|||Forms, Reports, Code, etc..
-|Connection Settings|||clsDbProjProperty
-|SQL Functions |✔️|❌|clsAdpFunction|
-|SQL Views |✔️|❌|clsAdpServerView|
-|SQL Stored Procedures |✔️|❌|clsAdpProcedure|
-|SQL Tables |✔️|❌|clsAdpTable|
-|SQL Triggers |✔️|❌|clsAdpTrigger|
+|Connection Settings    |||clsDbProjProperty
+|SQL Functions          |✔️|n/a|clsAdpFunction
+|SQL Views              |✔️|n/a|clsAdpServerView
+|SQL Stored Procedures  |✔️|n/a|clsAdpProcedure
+|SQL Tables             |✔️|n/a|clsAdpTable
+|SQL Triggers           |✔️|n/a|clsAdpTrigger
 |💼 **OTHER**||||
-|Saved VCS Options       |✔️|✔️|clsOptions|
+|Saved VCS Options      |✔️|✔️|clsOptions|
+
+
+## ADP Projects
+
+Working with *.adp files is very similar to working with regular (MDB) Microsoft Access databases. All of the main database objects can be exported and imported just like MDB files. When it comes to SQL server objects, the object definitions are exported for tracking in source control, but this system does not attempt to modify any SQL server objects. (Hence the n/a note on importing SQL objects.)
 
 Missing something? Create an issue or a pull request.
