@@ -34,12 +34,10 @@ The *Testing* column indicates whether a test item and testing code has been cre
 |Linked Structure       |✔️|✔️|clsDbTableDef
 |Table Data (TDF)       |✔️|✔️|clsDbTableData
 |Table Data (XML)       |✔️|✔️|clsDbTableData
-|Relationships          |✔️|✔️|clsDbRelation
 |Table Data Macros      |✔️|✔️|clsDbTableDataMacro
 |💼 **QUERIES**
 |Designer Layout        |✔️|✔️|clsDbQuery
 |SQL Output             |✔️|✔️|clsDbQuery
-|Formatted SQL          |❌|n/a|
 |Pass Through Queries   |✔️|✔️|clsDbQuery
 |💼 **FORMS**
 |Form objects           |✔️|✔️|clsDbForm
@@ -57,16 +55,17 @@ The *Testing* column indicates whether a test item and testing code has been cre
 |Project Properties     |✔️|✔️|clsDbProjProperty
 |Object Descriptions    |✔️|✔️|clsDbDocument
 |Application Icon       |✔️|✔️|clsDbProperty
-|Embedded Images        |❌|||
+|Embedded Images        |✔️|✔️|clsDbSharedImage
 |Saved Imp/Exp Specs    |✔️|✔️|clsDbSavedSpec
 |System Imp/Exp Specs   |✔️|✔️|clsDbImexSpec
 |Summary Properties     |✔️|✔️|clsDbDocument
-|Nav. Pane Groups|
+|Relationships          |✔️|✔️|clsDbRelation
+|Nav. Pane Groups       |✔️|✔️|clsNavPaneGroup
 |💼 **VBE PROJECT**
 |Project Properties     |✔️|✔️|clsDbVbeProject
 |GUID References        |✔️|✔️|clsDbVbeReference
 |File/Lib References    |✔️|✔️|clsDbVbeReference
-|Forms 2.0 documents    
+|Forms 2.0 documents    |✔️|✔️|clsDbVbeForm
 |💼 **ADP PROJECTS**
 |Connection Settings    |||clsDbProjProperty
 |SQL Functions          |✔️|n/a|clsAdpFunction
@@ -74,7 +73,7 @@ The *Testing* column indicates whether a test item and testing code has been cre
 |SQL Stored Procedures  |✔️|n/a|clsAdpProcedure
 |SQL Tables             |✔️|n/a|clsAdpTable
 |SQL Triggers           |✔️|n/a|clsAdpTrigger
-|💼 **OTHER**||||
+|💼 **OTHER**
 |Saved VCS Options      |✔️|✔️|clsOptions
 
 
