@@ -19,7 +19,11 @@ The options dialog can be opened from the main screen by click the `Options` but
 ## General
 
  * **Export Folder** - I like to keep this relative to the project, but it can be customized here.
- * **Show Debug** - Show more verbose messages while running.
+    * *[Blank]* - Use default name of `/[database.accdb].src`, i.e. `/Test.accdb.src`
+    * *Relative Path* - Prefix folder name with a backslash. For example, to export source into a subfolder called `Source`, you would enter `\Source` in this box.
+    * *Absolute Path* - You may also use a full path name to a folder. I.e. `W:\Git\Projects\Vehicles Database`
+    
+ * **Show Detailed Output** - Show more verbose messages while running.
  * **Include VBE** - Access objects are always exported, and include the VBA code. This option gives you the ability to also export the VBE objects, which can be helpful if you are dragging and dropping these files to other projects, or importing as VBE objects.
  * **Fast Save** - Major performance gain with small changes to large projects. This attempts to only export the objects that have changed since the last export. This especially helps to not have to export forms and reports if they have not changed.
  * **Save Print Vars** - Saves a copy of the print variables, such as custom printer settings used in reports.
