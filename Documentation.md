@@ -12,7 +12,7 @@ _Note: This aspect of building the database from source files is still under dev
 
 # Options
 
-The options dialog can be opened from the main screen by click the `Options` button.
+The options dialog can be opened from the main screen by click the `Options` button. Internally the options are stored in a `vcs-options.json` file in the path of the exported source code. These options are loaded and used when exporting to source files, or when building a project from source.
 
 ## General
 
@@ -93,7 +93,7 @@ For more information about the encryption used by this add-in, please see [this 
  * **Restore Defaults** - In the current project (open database), restore all the options to their default values based on your saved system defaults.
 
  * **Clear Defaults** - Reset all the options to the default settings specified in the add-in source code. If you click this button, then the *Save as Default* button, it will reset any user customizations to the default options.
- 
+
  * **Remove Add-In** - Uninstalls the add-in from your user profile, including all saved defaults and encryption keys.
 
 
