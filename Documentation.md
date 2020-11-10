@@ -28,7 +28,17 @@ The options dialog can be opened from the main screen by click the `Options` but
  * **Strip out Publish Option** - Strips out some *Publish to Web* settings from source files that are irrelevant to most projects.
  * **Aggressive Sanitize** - Removes object GUIDs, name maps, and other data that changes from build to build. (These values are recreated automatically when importing source files.) From a development perspective, these are more like binary artifacts that just add noise to the version control commits, reducing clarity on actual code changes.
  * **Export Theme Files** - Microsoft Access theme files (*.thmx) are actually zip files containing XML and other files that define the specifics of a theme. If you are customizing a theme, you may wish to extract these files so your changes can be tracked in Version Control.
- * **Save Report Print Settings** - Saves a copy of the print configuration for reports and forms. This is especially useful when you are using specific printer settings. The output is stored in human-readable json.
+ * **Save Report Print Settings** - Saves a copy of the print configuration for reports and forms. This is especially useful when you are using specific printer settings. The output is stored in human-readable json. By default, page orientation and paper size are saved with each report, but additional options are also available.
+
+<details>
+<summary>Show Advanced Options...</summary>
+
+![](img/options-printer-settings.jpg)
+
+Note that these options only determine what is *Exported* and saved to the JSON file. Any settings defined in the JSON source file will be applied when the report object is Imported, regardless of the currently specified options.
+
+</details>
+
  * **Save Query SQL** - In addition to the Access object, this option exports a copy of just the SQL code from queries. I find this much more readable than the source of the Access Object when reviewing what I actually changed on the SQL side. (The Access object includes other information relating to the layout of the query designer.)
  * **Save Table SQL** - In addition to the Access object, this creates a SQL statement like what you would use to create the table. Here again I find this easier to see at a glance what changed in the actual structure of the table between versions.
  * **Security** - Define the security level you would like to use for potentially sensitive information like file paths, user or domain name.
