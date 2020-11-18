@@ -6,3 +6,6 @@ Describes how to install and use this tool, as well as detailed descriptions of 
 
 ## [[Supported Objects]]
 Here you can find an extensive list of what is and isn't supported by this system.
+
+## [[Advanced Git Integration]]
+More information about an optional tighter integration with git.
