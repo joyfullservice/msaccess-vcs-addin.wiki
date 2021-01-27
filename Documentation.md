@@ -22,6 +22,7 @@ The options dialog can be opened from the main screen by click the `Options` but
     * *[Blank]* - Use default name of `/[database.accdb].src`, i.e. `/Test.accdb.src`
     * *Relative Path* - Prefix folder name with a backslash. For example, to export source into a subfolder called `Source`, you would enter `\Source` in this box.
     * *Absolute Path* - You may also use a full path name to a folder. I.e. `W:\Git\Projects\Vehicles Database`
+    * *Placeholder* - In combination with the above options, you may also use a `%dbName%` [placeholder](https://github.com/joyfullservice/msaccess-vcs-integration/issues/139) to use the database filename in a custom path. I.e. `\src\%dbName%.src\`
 
  * **Use Fast Save** - Major performance gain with small changes to large projects. This attempts to only export the objects that have changed since the last export. This especially helps to not have to export forms and reports if they have not changed.    
  * **Show Detailed Output** - Show more verbose messages while running.
