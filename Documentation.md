@@ -43,9 +43,9 @@ Note that these options only determine what is *Exported* and saved to the JSON 
  * **Save Query SQL** - In addition to the Access object, this option exports a copy of just the SQL code from queries. I find this much more readable than the source of the Access Object when reviewing what I actually changed on the SQL side. (The Access object includes other information relating to the layout of the query designer.)
  * **Save Table SQL** - In addition to the Access object, this creates a SQL statement like what you would use to create the table. Here again I find this easier to see at a glance what changed in the actual structure of the table between versions.
  
- * **Use git integration - (Work in Progress, only part of dev at the moment).
+ * **Use git integration** - (Work in Progress, only part of dev at the moment).
 
- * **Show Legacy Prompts - If you have the integrated VCS as part of your Access Project, the Addin will remind you those modules aren't needed.
+ * **Show Legacy Prompts** - If you have the integrated VCS as part of your Access Project, the Addin will remind you those modules aren't needed.
    * *Checked* - Prompts are on.
    * *Cleared* - Prompts are off. 
 
