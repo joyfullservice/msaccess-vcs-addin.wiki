@@ -32,7 +32,7 @@ The options dialog can be opened from the main screen by click the `Options` but
  * **Save Report Print Settings** - Saves a copy of the print configuration for reports and forms. This is especially useful when you are using specific printer settings. The output is stored in human-readable json. By default, page orientation and paper size are saved with each report, but additional options are also available.
 
 <details>
-<summary>Show Advanced Printer Options...</summary>
+   <summary>Show Advanced Printer Options...</summary>
 
 ![](img/options-printer-settings.jpg)
 
