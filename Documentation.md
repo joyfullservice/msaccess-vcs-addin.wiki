@@ -32,7 +32,7 @@ The options dialog can be opened from the main screen by click the `Options` but
  * **Save Report Print Settings** - Saves a copy of the print configuration for reports and forms. This is especially useful when you are using specific printer settings. The output is stored in human-readable json. By default, page orientation and paper size are saved with each report, but additional options are also available.
 
 <details>
-<summary>Show Advanced Options...</summary>
+<summary>Show Advanced Printer Options...</summary>
 
 ![](img/options-printer-settings.jpg)
 
@@ -42,7 +42,14 @@ Note that these options only determine what is *Exported* and saved to the JSON 
 
  * **Save Query SQL** - In addition to the Access object, this option exports a copy of just the SQL code from queries. I find this much more readable than the source of the Access Object when reviewing what I actually changed on the SQL side. (The Access object includes other information relating to the layout of the query designer.)
  * **Save Table SQL** - In addition to the Access object, this creates a SQL statement like what you would use to create the table. Here again I find this easier to see at a glance what changed in the actual structure of the table between versions.
- * **Security** - Define the security level you would like to use for potentially sensitive information like file paths, user or domain name.
+ 
+ * **Use git integration - (Work in Progress, only part of dev at the moment).
+
+ * **Show Legacy Prompts - If you have the integrated VCS as part of your Access Project, the Addin will remind you those modules aren't needed.
+   * *Checked* - Prompts are on.
+   * *Cleared* - Prompts are off. 
+
+* **Security** - Define the security level you would like to use for potentially sensitive information like file paths, user or domain name.
    * *None* - (Default) Just export everything like it is stored in the database.
    * *Encrypt* - Use a basic encryption to mask sensitive data.
    * *Remove* - Remove the sensitive data from the export files. (Note that you may not be able to successfully build from source if you choose this option.)
