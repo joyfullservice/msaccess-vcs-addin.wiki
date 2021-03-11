@@ -7,7 +7,7 @@ The add-on no longer supports encryption! [See this Issue for details.](https://
 
 If you have source code that needs to be built from an encrypted export, you can download [Release Version 3.3.1](https://github.com/joyfullservice/msaccess-vcs-integration/releases/tag/v3.3.1); this is the last version which supports building from an encrypted code base. 
 
-Once you build from your encrypted source, you should remove the encryption from your project and export again. The ability to build from an encrypted source will be completely discontinued in 2022 March.
+Once you build from your encrypted source, you should remove the encryption from your project and export again. The ability to build from an encrypted source will be completely discontinued in **2022 March**.
 
 # Encrypting Sensitive Data - DISCONTINUED
 
