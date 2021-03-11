@@ -1,4 +1,11 @@
-# Encrypting Sensitive Data
+# WARNING! This has been DISCONTINUED!
+The below is left in case you need to DECRYPT your source files while building. 
+
+The add-on no longer supports encryption! [See this Issue for details.](https://github.com/joyfullservice/msaccess-vcs-integration/issues/193)
+
+**If you need encryption, you should use full-directory encryption to ensure your entire source code is protected.**
+
+# Encrypting Sensitive Data - DISCONTINUED
 
 This tool includes some very basic encryption tools to optionally mask sensitive data before exporting it. While this is probably very adequate in most development scenarios, I want to point out some very important notes.
 
