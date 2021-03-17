@@ -1,15 +1,18 @@
-# WARNING! This has been DISCONTINUED!
-The below is left in case you need to DECRYPT your source files while building. 
+# *PLEASE NOTE - This feature has been DISCONTINUED
 
-The add-on no longer supports encryption! [See this Issue for details.](https://github.com/joyfullservice/msaccess-vcs-integration/issues/193)
+The section below is left in case you need to DECRYPT your source files while building. 
 
-**If you need encryption, you should use full-directory encryption to ensure your entire source code is protected.**
+The add-on no longer supports encryption of certain items (such as file paths) within source files. [See this Issue for details.](https://github.com/joyfullservice/msaccess-vcs-integration/issues/193)
 
-If you have source code that needs to be built from an encrypted export, you can download [Release Version 3.3.1](https://github.com/joyfullservice/msaccess-vcs-integration/releases/tag/v3.3.1); this is the last version which supports building from an encrypted code base. 
+**If you need to encrypt your project, you should use another method such as full-directory encryption to ensure your entire source code is protected.**
 
-Once you build from your encrypted source, you should remove the encryption from your project and export again. The ability to build from an encrypted source will be completely discontinued in **2022 March**.
+If you have source code that contains encrypted items created from a previous version of this add-in, and you need to build the project from source, you can download [Release Version 3.3.1](https://github.com/joyfullservice/msaccess-vcs-integration/releases/tag/v3.3.1); this is the last version which supports building from a (partially) encrypted code base. 
 
-## Encryption DISCONTINUED!
+Once you build your project from the encrypted source, you should set the `Security` to none remove the encryption from your project and export again. This page and related code items will be retired in **March 2022**.
+
+Note, this only affects projects where you do not have a working copy of the Microsoft Access database project itself. If you have a working project, you can simply upgrade the add-in and export source to continue on your way. Going forward, no items will be "encrypted" in the source code, and it will be your responsibility as a developer to ensure that sensitive information is not published publicly.
+
+## Legacy Documentation Below
 
 ![](img/options-encryption.jpg)
 
