@@ -91,4 +91,5 @@ These affect your system at large; not just the currently open Access Project.
 
  * **Clear Defaults** - Reset all the options to the default settings specified in the add-in source code. If you click this button, then the *Save as Default* button, it will reset any user customizations to the default options.
 
+## Uninstalling
  * **Remove Add-In** - Uninstalls the add-in from your user profile, including all saved defaults and encryption keys.
