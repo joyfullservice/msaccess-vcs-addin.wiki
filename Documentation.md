@@ -96,8 +96,6 @@ One of the unique features of this add-in is the ability to build a fully functi
 
 ![](img/options-settings.jpg)
 
-For more information about the encryption used by this add-in, please see [this page](Encryption).
-
  * **Save as Default** - Save the current options as default for new projects. Anytime you export source and a `vcs-options.json` file does not already exist, it will use the default options that you have specified.
 
  * **Restore Defaults** - In the current project (open database), restore all the options to their default values based on your saved system defaults.
