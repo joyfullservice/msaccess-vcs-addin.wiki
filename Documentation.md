@@ -92,16 +92,6 @@ One of the unique features of this add-in is the ability to build a fully functi
 
  * Save output specification changes for the selected table. You should see the Save Data column update in the list of tables when you click the Update button.
 
-## Encryption
-
-![](img/options-encryption.jpg)
-
-For more information about the encryption used by this add-in, please see [this page](Encryption).
-
- * **I Understand** - Acknowledge that you have read the disclaimer, and and would like to set the encryption key.
- 
- * **Key Name** - This is the name used to reference the encryption key that is stored in the registry. When multiple users are working on the same system, the can set the same key and name, and be able to decrypt the encrypted paths and other content when building the application from their respective computers.
-
 ## Settings
 
 ![](img/options-settings.jpg)
