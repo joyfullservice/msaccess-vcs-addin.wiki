@@ -9,6 +9,14 @@ If you have source code that needs to be built from an encrypted export, you can
 
 Once you build from your encrypted source, you should remove the encryption from your project and export again. The ability to build from an encrypted source will be completely discontinued in **2022 March**.
 
+## Encryption DISCONTINUED!
+
+![](img/options-encryption.jpg)
+
+ * **I Understand** - Acknowledge that you have read the disclaimer, and and would like to set the encryption key.
+ 
+ * **Key Name** - This is the name used to reference the encryption key that is stored in the registry. When multiple users are working on the same system, the can set the same key and name, and be able to decrypt the encrypted paths and other content when building the application from their respective computers.
+
 # Encrypting Sensitive Data - DISCONTINUED
 
 This tool includes some very basic encryption tools to optionally mask sensitive data before exporting it. While this is probably very adequate in most development scenarios, I want to point out some very important notes.
