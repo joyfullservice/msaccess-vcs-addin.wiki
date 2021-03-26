@@ -41,6 +41,7 @@ The *Testing* column indicates whether a test item and testing code has been cre
 |Pass Through Queries   |✔️|✔️|clsDbQuery
 |💼 **FORMS**
 |Form objects           |✔️|✔️|clsDbForm
+|Saved print settings   |✔️|✔️|clsDbReport|Optional
 |💼 **REPORTS**
 |Report objects         |✔️|✔️|clsDbReport
 |Saved print settings   |✔️|✔️|clsDbReport|Optional
@@ -64,6 +65,7 @@ The *Testing* column indicates whether a test item and testing code has been cre
 |Embedded Office Theme  |✔️|✔️|clsDbTheme
 |💼 **VBE PROJECT**
 |Project Properties     |✔️|✔️|clsDbVbeProject
+|Compilation Arguments  |✔️|✔️|clsDbVbeProject
 |GUID References        |✔️|✔️|clsDbVbeReference
 |File/Lib References    |✔️|✔️|clsDbVbeReference
 |Forms 2.0 documents    |✔️|✔️|clsDbVbeForm
