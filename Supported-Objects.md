@@ -27,6 +27,7 @@ The *Testing* column indicates whether a test item and testing code has been cre
 |-----------------------|:----:|:----:|---------|
 |💼 **TABLES**
 |Access Table           |✔️|✔️|clsDbTableDef
+|Extended Properties    |✔️|✔️|clsDbTableDef
 |Table SQL              |✔️|✔️|clsDbTableDef
 |Linked Table           |✔️|✔️|clsDbTableDef
 |Linked PrimaryKey      |✔️|✔️|clsDbTableDef
