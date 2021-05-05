@@ -30,4 +30,13 @@ If you want to make changes to your Addin (and contribute those to others!), do 
 
 ![image](https://user-images.githubusercontent.com/54177882/117139316-197a6880-ad7a-11eb-95ca-1cb3c12a712f.png)
 
-7. See above for PR guidelines.
+7. To edit the VCS, click the "x" button instead of the "install" on the loading form.
+
+![image](https://user-images.githubusercontent.com/54177882/117144981-990b3600-ad80-11eb-8413-db75258dc9ca.png)
+
+8. To edit forms for the VCS, open in "Design View"; their loading code / functions won't run.
+
+![image](https://user-images.githubusercontent.com/54177882/117144997-9c9ebd00-ad80-11eb-8c31-a56ed881fc18.png)
+
+
+9. See above for PR guidelines.
