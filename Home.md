@@ -6,3 +6,6 @@ Describes how to install and use this tool, as well as detailed descriptions of 
 
 ## [[Supported Objects]]
 Here you can find an extensive list of what is and isn't supported by this system.
+
+## [[Contributing]]
+If you really like this addin, you're welcome to contribute. Here's some guidelines for doing so, and suggested practices.
