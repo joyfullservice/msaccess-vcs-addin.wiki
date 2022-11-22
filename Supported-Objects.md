@@ -23,6 +23,12 @@ If you are looking for a specific type of object or property that you want to ex
 
 The *Testing* column indicates whether a test item and testing code has been created in the *Testing.accdb* database to verify that particular item after import from source code. *Test location* indicates where to find the object in the database.
 
+|Type                     |Export|Import|VBA Class|Testing|Test Object|
+|-------------------------|:----:|:----:|---------|:-----:|-------|
+|💼 **TABLES**
+|Access Table             |✔️|✔️|clsDbTableDef|✔️|clsDbTableDef
+|Extended Properties      |✔️|✔️|clsDbTableDef|✔️|clsDbTableDef
+
 |Type                     |Export|Import|VBA Class|
 |-------------------------|:----:|:----:|---------|
 |💼 **TABLES**
